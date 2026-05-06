@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Airborne Public School</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* BODY */
+    body {
+      background: #f8fafc;
+      color: #1f2937;
+    }
+
+    /* NAVBAR */
+    header {
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      background: rgba(30, 58, 138, 0.95);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 5%;
+      z-index: 1000;
+    }
+
+    header h2 {
+      color: white;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .btn {
+      background: #3B82F6;
+      padding: 8px 15px;
+      border-radius: 6px;
+      color: white;
+      text-decoration: none;
+    }
+
+    /* HERO */
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+
+      background: linear-gradient(rgba(30, 58, 138, 0.7), rgba(59, 130, 246, 0.7)),
+        url('https://images.unsplash.com/photo-1588072432836-e10032774350') center/cover;
+
+      color: white;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 45px;
+    }
+
+    .hero span {
+      color: #93c5fd;
+    }
+
+    .hero p {
+      margin: 15px 0;
+    }
+
+    .hero .buttons a {
+      margin: 5px;
+    }
+
+    /* STATS */
+    .stats {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      background: white;
+      padding: 30px;
+      flex-wrap: wrap;
+    }
+
+    .stats div {
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    /* SECTION */
+    section {
+      padding: 60px 5%;
+      text-align: center;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      width: 260px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    /* GALLERY */
+    .gallery img {
+      width: 100%;
+      max-width: 300px;
+      margin: 10px;
+      border-radius: 10px;
+    }
+
+    /* CTA */
+    .cta {
+      background: #1E3A8A;
+      color: white;
+      padding: 60px;
+    }
+
+    /* CONTACT */
+    .contact p {
+      margin: 10px 0;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #111827;
+      color: white;
+      padding: 20px;
+    }
+
+    /* WHATSAPP BUTTON */
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 12px 15px;
+      border-radius: 50%;
+      font-size: 20px;
+      text-decoration: none;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width: 768px) {
+      .hero h1 {
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>Airborne School</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="admissions.html">Admissions</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn" href="admissions.html">Apply</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <h1>A Perfect School <br> For <span>Your Kids</span></h1>
+      <p>Airborne Public School provides quality education and a bright future.</p>
+      <div class="buttons">
+        <a href="admissions.html" class="btn">Register Now</a>
+        <a href="about.html" class="btn">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats">
+    <div>🏫 5 Campuses</div>
+    <div>👩‍🏫 50+ Staff</div>
+    <div>🎓 1000+ Students</div>
+  </div>
+
+  <!-- FEATURES -->
+  <section>
+    <h2>Why Choose Us</h2>
+    <div class="cards">
+      <div class="card">Qualified Teachers</div>
+      <div class="card">Modern Learning</div>
+      <div class="card">Character Building</div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery">
+    <h2>Gallery</h2>
+    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1">
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2>Give your child the best education</h2>
+    <a class="btn" href="admissions.html">Enroll Now</a>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p>📞 +92 3153694947</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Airborne Public School</p>
+  </footer>
+
+  <!-- WHATSAPP -->
+  <a class="whatsapp" href="https://wa.me/923153694947" target="_blank">💬</a>
+
+</body>
+
+</html>
